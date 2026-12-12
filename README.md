@@ -13,6 +13,7 @@
 | [0231-power-of-two](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0231-power-of-two) |
 | [0282-expression-add-operators](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0282-expression-add-operators) |
 | [1248-count-number-of-nice-subarrays](https://github.com/AnukalpCreates/DSA-Journey/tree/master/1248-count-number-of-nice-subarrays) |
+| [3871-count-commas-in-range-ii](https://github.com/AnukalpCreates/DSA-Journey/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AnukalpCreates/DSA-Journey/tree/master/3875-construct-uniform-parity-array-i) |
 ## Recursion
 |  |
