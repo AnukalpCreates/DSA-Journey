@@ -250,6 +250,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0023-merge-k-sorted-lists) |
 | [0239-sliding-window-maximum](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0239-sliding-window-maximum) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Monotonic Queue
@@ -259,6 +260,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0023-merge-k-sorted-lists) |
 | [0146-lru-cache](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0146-lru-cache) |
 ## Doubly-Linked List
 |  |
@@ -375,10 +377,19 @@
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0023-merge-k-sorted-lists) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 ## Binary Search Tree
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0703-kth-largest-element-in-a-stream) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/AnukalpCreates/DSA-Journey/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
